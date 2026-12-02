@@ -26,7 +26,13 @@ fn main() {
     id_counts.sort_by(|a, b| b.1.cmp(a.1));
 
     println!(
-        "Result: {}",
+        "Part 1: {}",
         id_counts[0].0 * id_counts[1].0 * id_counts[2].0
+    );
+
+    let n_ids = id_counts.len();
+    println!(
+        "Part 2: {}",
+        id_counts[n_ids - 1].0 * id_counts[n_ids - 2].0 * id_counts[n_ids - 3].0
     );
 }
